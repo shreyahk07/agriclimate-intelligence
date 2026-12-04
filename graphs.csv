@@ -1,0 +1,14 @@
+Case,Indicator,Value,Unit,Interpretation
+1,Remaining yield index,86.5,% of reference,Derived from 100 minus reduction
+1,Yield reduction,13.5,%,Reported
+2,Affected area,107000,ha,Approximate; all crops
+3,Reported lower bound,100000,ha,Actual area greater; all crops
+4,Severe moisture stress,25,index,Derived from reference minus maximum loss
+4,Reference yield,100,index,Normalized reference
+5,Leaf damage,8.33,%,Reported
+5,Flower damage,46.66,%,Reported
+5,Fruit damage,42.76,%,Reported
+5,Flower drop,62.66,%,Reported
+5,Fruit drop,53.67,%,Reported
+5,Seedling damage,93.33,%,Reported
+4,Maximum yield reduction,75,%,Reported field-study maximum; supporting input
